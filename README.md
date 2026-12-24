@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="earth-still.png">
-  <img src="earth.webp" width="100%" alt="A pixel Earth turning in space, with light travelling between cities.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="earth-loop-still.png">
+  <img src="earth-loop.webp" width="100%" alt="A pixel Earth turning in space, with light travelling between cities.">
 </picture>
 
 # Hello, I'm [Bryan Alexandros](https://balexandros.dev)
