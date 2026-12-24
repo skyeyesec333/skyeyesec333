@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="earth-still.png">
-  <img src="earth.webp" width="100%" alt="BALEXANDROS. Interactive 3D, web dev, superintelligence and advanced agentic research. A pixel Earth turns behind the name, with light travelling between cities.">
+  <img src="earth.webp" width="100%" alt="A pixel Earth turning in space, with light travelling between cities.">
 </picture>
 
 # Hello, I'm [Bryan Alexandros](https://balexandros.dev)
