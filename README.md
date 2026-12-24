@@ -4,10 +4,10 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="images/activity-phone-still.a86b5722.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="images/activity-still.a86b5722.svg">
-  <source media="(max-width: 600px)" srcset="images/activity-phone.a86b5722.svg">
-  <img src="images/activity.a86b5722.svg" width="100%" alt="My GitHub contributions over the last year: the total, a weekly curve and a square for every day. Redrawn hourly.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="images/activity-phone-still.4bef411e.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="images/activity-still.4bef411e.svg">
+  <source media="(max-width: 600px)" srcset="images/activity-phone.4bef411e.svg">
+  <img src="images/activity.4bef411e.svg" width="100%" alt="My GitHub contributions over the last year: the total, a weekly curve and a square for every day. Redrawn hourly.">
 </picture>
 
 <picture>
