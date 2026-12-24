@@ -38,7 +38,7 @@ My background is a mix of cybersecurity, AI, design and business development. I 
 ### Companies I run
 
 - [Skylance](https://skylance.org) - Advisory firm for cross-border deals and major projects. We also fill senior seats part-time: COO, CISO, AI officer and forward-deployed engineers (FDEs).
-- [Studio XB](https://studioxb.dev) - Interactive 3D experiences and "non-slop" websites.
+- [Studio XB](https://studioxb.dev) - Interactive 3D experiences, digital twins, and "non-slop" websites.
 
 ### Other roles
 
