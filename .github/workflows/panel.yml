@@ -1,4 +1,5 @@
 name: Redraw the contribution panel
+# Started on time by a timer on my own computer; the schedule here is the backup, as GitHub often starts it late.
 on:
   schedule:
     - cron: "17 * * * *"
@@ -15,11 +16,13 @@ jobs:
       - name: Draw
         run: |
           curl -fsSL --retry 5 --retry-all-errors --max-time 30 https://github.com/users/skyeyesec333/contributions -o "$RUNNER_TEMP/calendar.html"
-          python3 panel/draw.py "$RUNNER_TEMP/calendar.html" images
+          mkdir "$RUNNER_TEMP/new"
+          python3 panel/draw.py "$RUNNER_TEMP/calendar.html" "$RUNNER_TEMP/new"
+          python3 panel/save.py "$RUNNER_TEMP/new"
       # committed as GitHub's own bot, so it never adds to the contribution count
       - name: Save
         run: |
-          git add images
+          git add images README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
