@@ -30,8 +30,8 @@ export function draw(ms, { phone = false, still = false } = {}) {
       d += `<text fill="#0ac7b4" style="${loop("r" + count, secs, `steps(${count})`, secs - (left % secs))}">${nums}</text>`;
     });
     end = label.length + 3 + reels.length;
-    // for the first minute of each hour's cycle it says "scanning now", then counts down again
-    css += `@keyframes r10{to{transform:translateY(${-10 * line}px)}}@keyframes r6{to{transform:translateY(${-6 * line}px)}}@keyframes p{50%{opacity:.25}}.p{animation:p 2s ease-in-out infinite}@keyframes go{0%,1.66%{opacity:0}1.67%,100%{opacity:1}}@keyframes now{0%,1.66%{opacity:1}1.67%,100%{opacity:0}}.go{${loop("go", HOUR, "linear", gone)}}.now{${loop("now", HOUR, "linear", gone)}}`;
+    // for two minutes it says "scanning now" (GitHub takes over a minute to show a new panel), then counts down again
+    css += `@keyframes r10{to{transform:translateY(${-10 * line}px)}}@keyframes r6{to{transform:translateY(${-6 * line}px)}}@keyframes p{50%{opacity:.25}}.p{animation:p 2s ease-in-out infinite}@keyframes go{0%,3.33%{opacity:0}3.34%,100%{opacity:1}}@keyframes now{0%,3.33%{opacity:1}3.34%,100%{opacity:0}}.go{${loop("go", HOUR, "linear", gone)}}.now{${loop("now", HOUR, "linear", gone)}}`;
     o += `<g class="go">${t(at(0), label + "in", "#ededed")}<g clip-path="url(#c)">${d}</g></g>${t(at(0), "scanning now", "#0ac7b4", "now")}`;
   }
   o += `<rect x="${pad}" y="17" width="6" height="6" fill="#0ac7b4"${still ? "" : ' class="p"'}/>`;
