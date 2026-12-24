@@ -3,7 +3,7 @@
   <img src="earth-loop.webp" width="100%" alt="A pixel Earth turning in space, with light travelling between cities.">
 </picture>
 
-# Hello, I'm [Bryan Alexandros](https://balexandros.dev)
+# Hello, I'm Bryan Alexandros
 
 This is my scoreboard of code, projects, and proof-of-work.
 
