@@ -1,6 +1,13 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="earth-loop-still.png">
-  <img src="earth-loop.webp" width="100%" alt="A pixel Earth turning in space, with light travelling between cities.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="images/corona-still.png">
+  <img src="images/corona.webp" width="100%" alt="A pixel Earth seen along its glowing edge at night, with city lights and light travelling between cities.">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="images/activity-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="images/activity-still.svg">
+  <source media="(max-width: 600px)" srcset="images/activity-phone.svg">
+  <img src="images/activity.svg" width="100%" alt="My GitHub contributions over the last year: the total, a weekly curve and a square for every day. Redrawn daily.">
 </picture>
 
 # Hello, I'm Bryan Alexandros
