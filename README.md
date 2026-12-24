@@ -16,6 +16,11 @@ This is my scoreboard of code, projects, and proof-of-work.
 
 My background is a mix of cybersecurity, AI, design and business development. I work between the US and Southeast Asia managing my own companies or as a fractional officer (see below).
 
+<picture>
+  <source media="(max-width: 600px)" srcset="images/badges-phone.svg">
+  <img src="images/badges.svg" alt="TypeScript, Python, React, Three.js, Blender, Unreal Engine, Tauri">
+</picture>
+
 ## Contributor to Hermes Agent
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) is the open-source AI agent from Nous Research, with more than 275,000 stars on GitHub. I run it every day, and when something breaks I track down the cause and send a fix upstream. Five of the project's merged pull requests carry my work, credited to me as author or co-author.
