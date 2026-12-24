@@ -9,11 +9,6 @@ This is my scoreboard of code, projects, and proof-of-work.
 
 My background is a mix of cybersecurity, AI, design and business development. I work between the US and Southeast Asia managing my own companies or as a fractional officer (see below).
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="hermes-still.png">
-  <img src="hermes.webp" width="100%" alt="Hermes Agent. Bugs found, fixed and sent upstream. Pixel lights arc over a planet's horizon and glow where they land.">
-</picture>
-
 ## Contributor to Hermes Agent
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) is the open-source AI agent from Nous Research, with more than 275,000 stars on GitHub. I run it every day, and when something breaks I track down the cause and send a fix upstream. Five of the project's merged pull requests carry my work, credited to me as author or co-author.
@@ -30,13 +25,6 @@ My background is a mix of cybersecurity, AI, design and business development. I 
 | **Terminal copy.** Text copied by programs in the Desktop terminal, such as Claude Code, reaches your clipboard. | [#130424](https://github.com/NousResearch/hermes-agent/pull/130424) (in review) |
 
 [All my pull requests](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Askyeyesec333)
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="hire-phone-still.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="hire-still.png">
-  <source media="(max-width: 600px)" srcset="hire-phone.webp">
-  <img src="hire.webp" width="100%" alt="A terminal where you choose a service. Part-time COO, part-time CISO, AI officer, forward-deployed engineer and cross-border deals through Skylance. Interactive 3D and websites through Studio XB. Each choice brings up matching work, such as a $518M+ EXIM interest letter Skylance supported. Email hello@balexandros.com.">
-</picture>
 
 ## What I do
 
