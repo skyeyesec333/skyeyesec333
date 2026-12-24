@@ -7,7 +7,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="images/activity-phone-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="images/activity-still.svg">
   <source media="(max-width: 600px)" srcset="images/activity-phone.svg">
-  <img src="images/activity.svg" width="100%" alt="My GitHub contributions over the last year: the total, a weekly curve and a square for every day. Redrawn daily.">
+  <img src="images/activity.svg" width="100%" alt="My GitHub contributions over the last year: the total, a weekly curve and a square for every day. Redrawn hourly.">
 </picture>
 
 # Hello, I'm Bryan Alexandros
