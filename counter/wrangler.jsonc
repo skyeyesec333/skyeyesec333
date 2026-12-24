@@ -1,0 +1,8 @@
+{
+  // Draws the countdown on github.com/skyeyesec333. Deploy: npx wrangler deploy
+  "name": "profile-scan",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false
+}
