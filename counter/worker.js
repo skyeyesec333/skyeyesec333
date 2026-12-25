@@ -5,19 +5,17 @@ const FONT = "AAEAAAAQAQAABAAAR0RFRgBgAIMAAAF8AAAAIkdQT1NEdEx1AAABHAAAAB5HU1VC7a
 const SCAN = 17 * 60, HOUR = 3600; // the panel is redrawn at 17 minutes past every hour (.github/workflows/panel.yml)
 
 export function draw(ms, { phone = false, still = false } = {}) {
-  const W = phone ? 390 : 900, H = phone ? 58 : 40, pad = phone ? 20 : 28, z = 13, y = 25, line = 24;
-  const does = `refreshes my total, ${phone ? "" : "weekly "}curve and daily squares`;
+  const W = phone ? 390 : 900, H = 40, pad = phone ? 20 : 28, z = 13, y = 25, line = 24;
   const gone = (((ms / 1000 - SCAN) % HOUR) + HOUR) % HOUR; // seconds since the last scan was due
-  const left = HOUR - gone, cw = z * 0.6 - 0.585, label = "next scan ";
+  const left = HOUR - gone, cw = z * 0.6 - 0.585, label = "Total refreshes ";
   const at = (i) => +(pad + 14 + i * cw).toFixed(2);
   const t = (x, txt, c, cls = "") => `<text x="${x}" y="${y}" fill="${c}"${cls && ` class="${cls}"`}>${txt}</text>`;
   const loop = (name, secs, how, into) => `animation:${name} ${secs}s ${how} ${-into.toFixed(2)}s infinite`;
   let css = `@font-face{font-family:G;src:url(data:font/woff2;base64,${FONT})}text{font:${z}px G,ui-monospace,Menlo,monospace;letter-spacing:-.045em;white-space:pre}`;
-  let o = "", end;
+  let o = "";
   if (still) {
     const when = "17 minutes past the hour";
     o += t(at(0), label + "at " + when, "#ededed");
-    end = label.length + 3 + when.length;
   } else {
     // one reel per digit: [seconds a digit stays up, digits on the reel]
     const reels = [[600, 6], [60, 10], null, [10, 6], [1, 10]];
@@ -29,17 +27,15 @@ export function draw(ms, { phone = false, still = false } = {}) {
       const nums = Array.from({ length: count }, (_, k) => `<tspan x="${x}" y="${y + k * line}">${count - 1 - k}</tspan>`).join("");
       d += `<text fill="#0ac7b4" style="${loop("r" + count, secs, `steps(${count})`, secs - (left % secs))}">${nums}</text>`;
     });
-    end = label.length + 3 + reels.length;
-    // for two minutes it says "scanning now" (GitHub takes over a minute to show a new panel), then counts down again
+    // for two minutes it says "Total refreshing now" (GitHub takes over a minute to show a new panel), then counts down again
     css += `@keyframes r10{to{transform:translateY(${-10 * line}px)}}@keyframes r6{to{transform:translateY(${-6 * line}px)}}@keyframes p{50%{opacity:.25}}.p{animation:p 2s ease-in-out infinite}@keyframes go{0%,3.33%{opacity:0}3.34%,100%{opacity:1}}@keyframes now{0%,3.33%{opacity:1}3.34%,100%{opacity:0}}.go{${loop("go", HOUR, "linear", gone)}}.now{${loop("now", HOUR, "linear", gone)}}`;
-    o += `<g class="go">${t(at(0), label + "in", "#ededed")}<g clip-path="url(#c)">${d}</g></g>${t(at(0), "scanning now", "#0ac7b4", "now")}`;
+    o += `<g class="go">${t(at(0), label + "in", "#ededed")}<g clip-path="url(#c)">${d}</g></g>${t(at(0), "Total refreshing now", "#0ac7b4", "now")}`;
   }
   o += `<rect x="${pad}" y="17" width="6" height="6" fill="#0ac7b4"${still ? "" : ' class="p"'}/>`;
-  o += phone ? `<text x="${at(0)}" y="43" fill="#a1a1a1">${does}</text>` : t(at(end + 2), does, "#a1a1a1");
   // a square for every five minutes since the last scan
-  const n = 12, s = 9, g = 4, x0 = W - pad - n * s - (n - 1) * g, y0 = phone ? 16 : 15.5;
+  const n = 12, s = 9, g = 4, x0 = W - pad - n * s - (n - 1) * g, y0 = 15.5;
   const sq = (x, fill, more = "") => `<rect x="${x}" y="${y0}" width="${s}" height="${s}" rx="1" fill="${fill}"${more}/>`;
-  for (let i = 0; i < n; i++) o += sq(x0 + i * (s + g), "#191919");
+  if (!still) for (let i = 0; i < n; i++) o += sq(x0 + i * (s + g), "#191919");
   if (!still) {
     for (let i = 1; i < n; i++) {
       const pc = (i / n) * 100;
@@ -49,7 +45,7 @@ export function draw(ms, { phone = false, still = false } = {}) {
     css += `@keyframes m{to{transform:translateX(${n * (s + g)}px)}}`;
     o += `<g style="${loop("m", HOUR, `steps(${n})`, gone)}">${sq(x0, "#0ac7b4", ' class="p"')}</g>`;
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="Every hour at 17 minutes past, a scan ${does}"><style>${css}</style><clipPath id="c"><rect x="0" y="${y - 16}" width="${W}" height="${line - 2}"/></clipPath><rect width="${W}" height="${H}" rx="8" fill="#0a0a0a"/>${o}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="Total refreshes every hour at 17 minutes past"><style>${css}</style><clipPath id="c"><rect x="0" y="${y - 16}" width="${W}" height="${line - 2}"/></clipPath><rect width="${W}" height="${H}" rx="8" fill="#0a0a0a"/>${o}</svg>`;
 }
 
 export default {

@@ -14,7 +14,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://profile-scan.bryann.workers.dev/scan.svg?phone&still">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://profile-scan.bryann.workers.dev/scan.svg?still">
   <source media="(max-width: 600px)" srcset="https://profile-scan.bryann.workers.dev/scan.svg?phone">
-  <img src="https://profile-scan.bryann.workers.dev/scan.svg" width="100%" alt="Every hour at 17 minutes past, a scan refreshes my total, weekly curve and daily squares.">
+  <img src="https://profile-scan.bryann.workers.dev/scan.svg" width="100%" alt="Total refreshes every hour at 17 minutes past.">
 </picture>
 
 # Hello, I'm Bryan Alexandros
